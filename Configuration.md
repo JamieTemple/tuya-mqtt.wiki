@@ -46,3 +46,47 @@ You can set the `root_topic` here ... although I suggest you just leave this as 
 ... more on the `device_id` in the next section ...
 
 ## devices
+
+The devices section contains the configuration details to allow tuya-mqtt to interact with your tuya outlet devices.
+
+It will look something like this:
+
+```
+   "devices": [
+        {
+            "id": 1,
+            "deviceIp": "192.168.0.120",
+            "deviceId": "0123456789abcdef0000",
+            "deviceKey": "fedcba9876543210",
+            "currentDps": 4,
+            "powerDps": 5,
+            "voltageDps": 6
+        },
+        {
+            "id": 2,
+            "deviceIp": "192.168.0.121",
+            "deviceId": "0123456789abcdef0001",
+            "deviceKey": "fedcba9876543210",
+            "currentDps": 4,
+            "powerDps": 5,
+            "voltageDps": 6
+        },
+```
+### id
+...
+
+### deviceIp
+...
+
+### deviceKey
+...
+
+### currentDps
+...
+
+### powerDps
+...
+
+### voltageDps
+...
+
