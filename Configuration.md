@@ -67,7 +67,8 @@ It will look something like this:
             "deviceIp": "192.168.0.121",
             "deviceId": "0123456789abcdef0001",
             "deviceKey": "fedcba9876543210"
-        },
+        }
+   ]
 ```
 ### id *(required)*
 This is a unique number that tuya-mqtt uses for exposing your device on an MQTT topic - e.g. `tuya/1/control` where the `1` is the `id`.
