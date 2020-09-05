@@ -17,8 +17,7 @@ The mqtt section looks a little like this:
         "clientId": "tuya-mqtt",
         "username": "mqtt-user",
         "password": "s3cretP@ssw0rd",
-        "root_topic": "tuya",
-        "qos": 2
+        "root_topic": "tuya"
     },
 ```
 
@@ -35,14 +34,15 @@ This is the unique id that tuya-mqtt presents itself to the MQTT broker with - y
 This is the username that tuya-mqtt will use for authenticating with your MQTT broker. If you don't know what to enter here, then I'm afraid I can't help you very much ... apart from pointing you [here](http://www.steves-internet-guide.com/mqtt-username-password-example/) if you're using Mosquitto.
 
 ### password
-...
+... erm ... see comments for *username* ...
 
 ### root_topic
-...
+tuya-mqtt publishes (and subscribes to) topics of the following form:
 
-### qos
-...
+`<root_topic>/<device_id>/<subject>`
 
+You can set the `root_topic` here ... although I suggest you just leave this as `tuya`.
 
+... more on the `device_id` in the next section ...
 
 ## devices
