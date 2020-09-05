@@ -73,6 +73,8 @@ It will look something like this:
 ### id *(required)*
 This is a unique number that tuya-mqtt uses for exposing your device on an MQTT topic - e.g. `tuya/1/control` where the `1` is the `id`.
 
+You just need to choose a unique number to assign here for each device.
+
 ### deviceIp *(required)*
 This is the **static** IP address of your tuya device, to allow tuya-mqtt to talk to the device (e.g. power outlet) on your network
 
