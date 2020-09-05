@@ -12,30 +12,37 @@ The mqtt section looks a little like this:
 
 ```
     "mqtt": {
-        "broker_address": "<ENTER YOUR MQTT BROKER ADDRESS HERE>",
+        "broker_address": "192.168.0.2",
         "port": 1883,
         "clientId": "tuya-mqtt",
-        "username": "<YOUR MQTT BROKER USER NAME>",
-        "password": "<YOUR MQTT BROKER PASSWORD>",
+        "username": "mqtt-user",
+        "password": "s3cretP@ssw0rd",
         "root_topic": "tuya",
         "qos": 2
     },
 ```
 
 ### broker_address
-...
+This is the IP address of your MQTT broker - e.g. `"192.168.0.2"`.
+
 ### port
-...
+This is the port on which your MQTT broker listens - most likely, the default value `1833`.
+
 ### clientId
-...
+This is the unique id that tuya-mqtt presents itself to the MQTT broker with - you can probably just leave this as the default value `"tuya-mqtt"`.
+
 ### username
-...
+This is the username that tuya-mqtt will use for authenticating with your MQTT broker. If you don't know what to enter here, then I'm afraid I can't help you very much ... apart from pointing you [here](http://www.steves-internet-guide.com/mqtt-username-password-example/) if you're using Mosquitto.
+
 ### password
 ...
+
 ### root_topic
 ...
+
 ### qos
 ...
+
 
 
 ## devices
